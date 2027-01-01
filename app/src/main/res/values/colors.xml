@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mabar_bg">#0B111F</color>
+    <color name="mabar_surface">#131C30</color>
+    <color name="mabar_primary">#6E869C</color>
+    <color name="mabar_teal">#47766C</color>
+    <color name="mabar_text_primary">#F3F6FA</color>
+    <color name="mabar_text_secondary">#9DB0C4</color>
+    <color name="mabar_divider">#223047</color>
+</resources>

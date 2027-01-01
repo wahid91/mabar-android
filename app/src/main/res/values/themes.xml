@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Mabar" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/mabar_bg</item>
+        <item name="android:statusBarColor">@color/mabar_bg</item>
+        <item name="android:navigationBarColor">@color/mabar_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Mabar.Launcher" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:statusBarColor">@color/mabar_bg</item>
+        <item name="android:navigationBarColor">@color/mabar_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

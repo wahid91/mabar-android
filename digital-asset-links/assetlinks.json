@@ -1,0 +1,22 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.mabar.rcadventure",
+      "sha256_cert_fingerprints": [
+        "GANTI_DENGAN_SHA256_RELEASE_KEYSTORE_ANDA"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "id.mabar.rcadventure.debug",
+      "sha256_cert_fingerprints": [
+        "GANTI_DENGAN_SHA256_DEBUG_KEYSTORE_ANDA"
+      ]
+    }
+  }
+]
