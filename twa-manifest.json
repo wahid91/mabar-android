@@ -1,0 +1,41 @@
+{
+  "packageId": "id.mabar.rcadventure",
+  "host": "mabar-rc.ai.studio",
+  "name": "Mabar — RC Adventure",
+  "launcherName": "Mabar",
+  "display": "standalone",
+  "themeColor": "#6E869C",
+  "themeColorDark": "#0B111F",
+  "navigationColor": "#0B111F",
+  "navigationColorDark": "#0B111F",
+  "navigationDividerColor": "#0B111F",
+  "navigationDividerColorDark": "#0B111F",
+  "backgroundColor": "#0B111F",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://mabar-rc.ai.studio/pwa-512x512.png",
+  "maskableIconUrl": "https://mabar-rc.ai.studio/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "mabar-release"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://mabar-rc.ai.studio/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appVersion": "1.0.0"
+}
