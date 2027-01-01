@@ -38,17 +38,17 @@ jobs:
 
       - name: Print Debug APK SHA-256 fingerprint for assetlinks.json
         run: |
-       SDK_DIR="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
-       APKSIGNER="$SDK_DIR/build-tools/35.0.0/apksigner"
-       APK=$(ls app/build/outputs/apk/debug/*.apk | head -n 1)
-       HEX=$("$APKSIGNER" verify --print-certs "$APK" | grep "certificate SHA-256 digest:" | head -n 1 | awk '{print $NF}')
-       COLON_UPPER=$(echo "$HEX" | tr '[:lower:]' '[:upper:]' | sed 's/../&:/g;s/:$//')
-       echo "SHA256=$COLON_UPPER"
-       echo "### SHA-256 Fingerprint (Debug APK)" >> "$GITHUB_STEP_SUMMARY"
-       echo "Masukkan nilai ini ke \`https://mabar-rc.ai.studio/.well-known/assetlinks.json\`:" >> "$GITHUB_STEP_SUMMARY"
-       echo '```' >> "$GITHUB_STEP_SUMMARY"
-       echo "$COLON_UPPER" >> "$GITHUB_STEP_SUMMARY"
-       echo '```' >> "$GITHUB_STEP_SUMMARY"
+          SDK_DIR="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
+          APKSIGNER="$SDK_DIR/build-tools/35.0.0/apksigner"
+          APK=$(ls app/build/outputs/apk/debug/*.apk | head -n 1)
+          HEX=$("$APKSIGNER" verify --print-certs "$APK" | grep "certificate SHA-256 digest:" | head -n 1 | awk '{print $NF}')
+          COLON_UPPER=$(echo "$HEX" | tr '[:lower:]' '[:upper:]' | sed 's/../&:/g;s/:$//')
+          echo "SHA256=$COLON_UPPER"
+          echo "### SHA-256 Fingerprint (Debug APK)" >> "$GITHUB_STEP_SUMMARY"
+          echo "Masukkan nilai ini ke \`https://mabar-rc.ai.studio/.well-known/assetlinks.json\`:" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          echo "$COLON_UPPER" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload Debug APK
         uses: actions/upload-artifact@v4
